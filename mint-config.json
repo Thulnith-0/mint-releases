@@ -17,5 +17,6 @@
     "tampa",
     "orlando"
   ],
-  "disabledAnimeSources": []
+  "disabledAnimeSources": [],
+  "syncEnabled": true
 }
