@@ -1,5 +1,5 @@
 {
-  "minVersionCode": 15,
+  "minVersionCode": 23,
   "aniwavesBase": "https://aniwaves.ru",
   "vidyApiBase": "https://api.wecollege.net",
   "vidyServers": [
